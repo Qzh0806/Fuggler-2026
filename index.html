@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 FUGGLER 放克牙寶｜新品強勢入侵</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Noto+Sans+TC:wght@400;700;900&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #111115;
+      --bg-card: #1b1b22;
+      --lime: #b8ff2c;
+      --yellow: #ffd600;
+      --pink: #ff4d8d;
+      --purple: #8b5cf6;
+      --cyan: #22d3ee;
+      --text: #f8fafc;
+      --muted: #a1a1aa;
+      --border: #000000;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-dark);
+      background-image:
+        radial-gradient(rgba(184, 255, 44, 0.08) 1px, transparent 1px),
+        radial-gradient(rgba(255, 77, 141, 0.06) 1px, transparent 1px);
+      background-size: 32px 32px;
+      background-position: 0 0, 16px 16px;
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    .font-display {
+      font-family: 'Bangers', 'Noto Sans TC', cursive;
+      letter-spacing: 1.5px;
+    }
+
+    /* Brutalist Sticker Utility */
+    .sticker-box {
+      border: 3px solid var(--border);
+      box-shadow: 6px 6px 0px var(--border);
+    }
+
+    /* Navbar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(17, 17, 21, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 3px solid #000;
+    }
+
+    .nav-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .logo-badge {
+      background: var(--lime);
+      color: #000;
+      padding: 4px 12px;
+      font-family: 'Bangers', sans-serif;
+      font-size: 1.7rem;
+      border: 3px solid #000;
+      box-shadow: 3px 3px 0 #000;
+      transform: rotate(-3deg);
+    }
+
+    .logo-year {
+      font-weight: 900;
+      font-size: 0.95rem;
+      color: var(--yellow);
+      letter-spacing: 1px;
+    }
+
+    nav {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+    }
+
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--lime);
+    }
+
+    .cart-btn {
+      background: var(--pink);
+      color: #fff;
+      border: 3px solid #000;
+      box-shadow: 4px 4px 0 #000;
+      padding: 8px 16px;
+      font-weight: 900;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      border-radius: 8px;
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+
+    .cart-btn:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0 #000;
+    }
+
+    .cart-count {
+      background: var(--yellow);
+      color: #000;
+      border: 2px solid #000;
+      border-radius: 999px;
+      padding: 0 7px;
+      font-size: 0.85rem;
+    }
+
+    /* Hero */
+    .hero {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 64px 24px 48px;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero-pill {
+      display: inline-block;
+      background: var(--yellow);
+      color: #000;
+      font-weight: 900;
+      font-size: 0.85rem;
+      padding: 6px 14px;
+      border: 3px solid #000;
+      box-shadow: 4px 4px 0 #000;
+      transform: rotate(-1.5deg);
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.6rem, 5vw, 4.3rem);
+      font-weight: 900;
+      line-height: 1.12;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 span {
+      color: var(--lime);
+      text-shadow: 4px 4px 0 #000;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 1.1rem;
+      max-width: 560px;
+      margin-bottom: 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .btn-primary {
+      background: var(--lime);
+      color: #000;
+      text-decoration: none;
+      font-weight: 900;
+      padding: 14px 28px;
+      border-radius: 10px;
+      border: 3px solid #000;
+      box-shadow: 5px 5px 0 #000;
+      transition: all 0.15s;
+      display: inline-block;
+    }
+
+    .btn-primary:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 7px 7px 0 #000;
+    }
+
+    .btn-secondary {
+      background: var(--bg-card);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 14px 28px;
+      border-radius: 10px;
+      border: 3px solid #000;
+      box-shadow: 5px 5px 0 #000;
+      transition: all 0.15s;
+      display: inline-block;
+    }
+
+    .btn-secondary:hover {
+      background: #272732;
+    }
+
+    .hero-visual {
+      position: relative;
+      background: linear-gradient(135deg, #27203a 0%, #152b29 100%);
+      border-radius: 20px;
+      padding: 28px;
+      border: 4px solid #000;
+      box-shadow: 10px 10px 0 #000;
+    }
+
+    .hero-collage {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .mini-card {
+      background: #fff;
+      border: 3px solid #000;
+      border-radius: 12px;
+      overflow: hidden;
+      aspect-ratio: 1 / 1;
+      position: relative;
+    }
+
+    .mini-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .mini-tag {
+      position: absolute;
+      bottom: 6px;
+      left: 6px;
+      background: #000;
+      color: var(--lime);
+      font-size: 0.72rem;
+      font-weight: 900;
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+
+    .floating-sticker {
+      position: absolute;
+      top: -18px;
+      right: -12px;
+      background: var(--pink);
+      color: #fff;
+      font-weight: 900;
+      padding: 10px 16px;
+      border: 3px solid #000;
+      box-shadow: 4px 4px 0 #000;
+      border-radius: 999px;
+      transform: rotate(8deg);
+      font-size: 0.9rem;
+    }
+
+    /* Caution Marquee */
+    .marquee-wrap {
+      background: var(--yellow);
+      color: #000;
+      border-top: 4px solid #000;
+      border-bottom: 4px solid #000;
+      padding: 10px 0;
+      overflow: hidden;
+      white-space: nowrap;
+      font-weight: 900;
+      font-size: 1rem;
+    }
+
+    .marquee-track {
+      display: inline-block;
+      animation: marquee 24s linear infinite;
+    }
+
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* Section Shared */
+    .section {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 72px 24px;
+    }
+
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 20px;
+      margin-bottom: 36px;
+    }
+
+    .section-title {
+      font-size: clamp(1.9rem, 3.5vw, 2.7rem);
+      font-weight: 900;
+    }
+
+    .section-subtitle {
+      color: var(--muted);
+      margin-top: 6px;
+    }
+
+    /* Filters */
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .filter-btn {
+      background: var(--bg-card);
+      color: var(--text);
+      border: 3px solid #000;
+      box-shadow: 3px 3px 0 #000;
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: var(--lime);
+      color: #000;
+      transform: translate(-1px, -1px);
+    }
+
+    /* Product Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 28px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 3px solid #000;
+      box-shadow: 7px 7px 0 #000;
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .card:hover {
+      transform: translate(-3px, -4px);
+      box-shadow: 10px 10px 0 #000;
+    }
+
+    .card-img-wrap {
+      position: relative;
+      background: #f4f4f5;
+      aspect-ratio: 1 / 1;
+      overflow: hidden;
+      border-bottom: 3px solid #000;
+    }
+
+    .card-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.35s ease;
+    }
+
+    .card:hover .card-img-wrap img {
+      transform: scale(1.05);
+    }
+
+    .img-fallback {
+      width: 100%;
+      height: 100%;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      text-align: center;
+      background: repeating-linear-gradient(
+        45deg,
+        #22222b,
+        #22222b 12px,
+        #1a1a22 12px,
+        #1a1a22 24px
+      );
+      color: #fff;
+    }
+
+    .img-fallback .teeth-icon {
+      font-size: 3.2rem;
+      margin-bottom: 10px;
+    }
+
+    .img-fallback small {
+      color: var(--lime);
+      font-family: monospace;
+      background: #000;
+      padding: 4px 8px;
+      border-radius: 4px;
+      margin-top: 8px;
+    }
+
+    .badge-top {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      padding: 4px 10px;
+      font-size: 0.78rem;
+      font-weight: 900;
+      border: 2px solid #000;
+      box-shadow: 2px 2px 0 #000;
+      border-radius: 6px;
+      color: #000;
+      z-index: 2;
+    }
+
+    .badge-crossover { background: var(--cyan); }
+    .badge-original { background: var(--lime); }
+    .badge-limited { background: var(--yellow); }
+
+    .card-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .card-series {
+      font-size: 0.78rem;
+      font-weight: 900;
+      color: var(--pink);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 4px;
+    }
+
+    .card-title {
+      font-size: 1.25rem;
+      font-weight: 900;
+      margin-bottom: 8px;
+    }
+
+    .card-desc {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 16px;
+      flex: 1;
+    }
+
+    .card-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.82rem;
+      background: #121217;
+      padding: 8px 12px;
+      border-radius: 8px;
+      border: 2px solid #2e2e3a;
+      margin-bottom: 16px;
+    }
+
+    .card-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .btn-detail {
+      background: transparent;
+      color: #fff;
+      border: 2px solid #3f3f4e;
+      padding: 9px;
+      border-radius: 8px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.15s;
+    }
+
+    .btn-detail:hover {
+      border-color: var(--cyan);
+      color: var(--cyan);
+    }
+
+    .btn-adopt {
+      background: var(--lime);
+      color: #000;
+      border: 2px solid #000;
+      box-shadow: 3px 3px 0 #000;
+      padding: 9px;
+      border-radius: 8px;
+      font-weight: 900;
+      cursor: pointer;
+      transition: 0.15s;
+    }
+
+    .btn-adopt:hover {
+      background: var(--yellow);
+    }
+
+    /* Concept Lab Spotlight */
+    .lab-section {
+      background: #17171f;
+      border-top: 4px solid #000;
+      border-bottom: 4px solid #000;
+    }
+
+    .lab-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 28px;
+    }
+
+    .lab-card {
+      background: #20202b;
+      border: 3px solid #000;
+      box-shadow: 7px 7px 0 #000;
+      border-radius: 16px;
+      padding: 24px;
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .lab-thumb {
+      width: 140px;
+      height: 140px;
+      border-radius: 12px;
+      border: 3px solid #000;
+      overflow: hidden;
+      background: #fff;
+    }
+
+    .lab-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .lab-tag {
+      display: inline-block;
+      background: var(--purple);
+      color: #fff;
+      font-size: 0.75rem;
+      font-weight: 900;
+      padding: 3px 10px;
+      border-radius: 4px;
+      margin-bottom: 8px;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.78);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 200;
+      padding: 20px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal {
+      background: var(--bg-card);
+      border: 4px solid #000;
+      box-shadow: 10px 10px 0 #000;
+      border-radius: 18px;
+      max-width: 760px;
+      width: 100%;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      position: relative;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: var(--pink);
+      color: #fff;
+      border: 2px solid #000;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-weight: 900;
+      cursor: pointer;
+      z-index: 5;
+    }
+
+    .modal-img {
+      background: #f4f4f5;
+      min-height: 320px;
+    }
+
+    .modal-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .modal-content {
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .spec-list {
+      list-style: none;
+      margin: 16px 0 22px;
+      display: grid;
+      gap: 8px;
+      font-size: 0.92rem;
+    }
+
+    .spec-list li {
+      background: #121217;
+      padding: 8px 12px;
+      border-radius: 8px;
+      border-left: 4px solid var(--lime);
+    }
+
+    /* Drawer Cart */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.65);
+      display: none;
+      justify-content: flex-end;
+      z-index: 250;
+    }
+
+    .drawer-backdrop.open {
+      display: flex;
+    }
+
+    .drawer {
+      width: 100%;
+      max-width: 400px;
+      background: var(--bg-card);
+      border-left: 4px solid #000;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      padding: 24px;
+    }
+
+    .drawer-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 16px;
+      border-bottom: 2px solid #2e2e3a;
+    }
+
+    .drawer-items {
+      flex: 1;
+      overflow-y: auto;
+      padding: 16px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .drawer-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #121217;
+      padding: 12px;
+      border-radius: 10px;
+      border: 2px solid #2e2e3a;
+    }
+
+    .remove-item {
+      background: none;
+      border: none;
+      color: var(--pink);
+      font-weight: 900;
+      cursor: pointer;
+    }
+
+    .disclaimer-box {
+      background: rgba(255, 214, 0, 0.12);
+      border: 2px dashed var(--yellow);
+      color: var(--yellow);
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      margin-bottom: 14px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 24px;
+      border-top: 3px solid #000;
+      background: #0b0b0e;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 860px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+      .modal {
+        grid-template-columns: 1fr;
+        max-height: 90vh;
+        overflow-y: auto;
+      }
+      nav {
+        display: none;
+      }
+      .lab-card {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-badge">FUGGLER</span>
+        <span class="logo-year">2026 NEW ARRIVALS</span>
+      </a>
+      <nav>
+        <a href="#lineup">新品陣容</a>
+        <a href="#concept-lab">原型機密室</a>
+        <a href="#adoption-guide">領養須知</a>
+      </nav>
+      <button class="cart-btn" id="openCartBtn">
+        🦷 領養清單 <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div>
+      <span class="hero-pill">🚨 2026 年度怪物警報：請勿任意對視</span>
+      <h1>醜到深處自然萌！<br><span>2026 放克牙寶</span> 全面入侵</h1>
+      <p>
+        集結史詩級跨界聯名、實驗室失控突變體，以及 2026 年限定紀念典藏款！
+        10 款全新「人齒絨毛怪」已正式突破防線，準備好將這些不安好心的可愛怪物帶回家了嗎？
+      </p>
+      <div class="hero-actions">
+        <a href="#lineup" class="btn-primary">探索 10 款 2026 新品 →</a>
+        <a href="#concept-lab" class="btn-secondary">潛入設計原型室</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <span class="floating-sticker">100% 擬真假牙警告！</span>
+      <div class="hero-collage">
+        <div class="mini-card">
+          <img src="images/fuggler-01.jpg" alt="海綿寶寶牙寶" onerror="this.style.display='none'">
+          <span class="mini-tag">海綿寶寶聯名</span>
+        </div>
+        <div class="mini-card">
+          <img src="images/fuggler-03.jpg" alt="蝙蝠俠牙寶" onerror="this.style.display='none'">
+          <span class="mini-tag">DC 蝙蝠俠</span>
+        </div>
+        <div class="mini-card">
+          <img src="images/fuggler-04.jpg" alt="花花牙寶" onerror="this.style.display='none'">
+          <span class="mini-tag">飛天小女警</span>
+        </div>
+        <div class="mini-card">
+          <img src="images/fuggler-09.jpg" alt="Care Bears 牙寶" onerror="this.style.display='none'">
+          <span class="mini-tag">Care Bears</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Caution Marquee -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      ⚠️ WARNING: HUMAN TEETH INSIDE • 2026 FUGGLER CHAOS COLLECTION • 跨界聯名全面暴走 • 實驗室怪胎 2026 登場 • 美國 250 週年特別企劃 • ADOPT AT YOUR OWN RISK •
+      ⚠️ WARNING: HUMAN TEETH INSIDE • 2026 FUGGLER CHAOS COLLECTION • 跨界聯名全面暴走 • 實驗室怪胎 2026 登場 • 美國 250 週年特別企劃 • ADOPT AT YOUR OWN RISK •
+    </div>
+  </div>
+
+  <!-- Product Lineup -->
+  <section class="section" id="lineup">
+    <div class="section-header">
+      <div>
+        <h2 class="section-title">2026 全系列新品陣容</h2>
+        <p class="section-subtitle">收錄跨界聯名、怪奇原創與年度限定共 10 款角色檔案</p>
+      </div>
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">全部新品 (10)</button>
+        <button class="filter-btn" data-filter="crossover">跨界聯名 (4)</button>
+        <button class="filter-btn" data-filter="original">怪奇原創 (3)</button>
+        <button class="filter-btn" data-filter="limited">限定典藏 (3)</button>
+      </div>
+    </div>
+
+    <div class="grid" id="productGrid"></div>
+  </section>
+
+  <!-- Concept Lab Spotlight -->
+  <section class="lab-section" id="concept-lab">
+    <div class="section">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">🔬 2026 秘密原型研究室</h2>
+          <p class="section-subtitle">搶先直擊設計手稿與尚未完全馴服的特別企劃原型</p>
+        </div>
+      </div>
+
+      <div class="lab-grid">
+        <div class="lab-card">
+          <div class="lab-thumb">
+            <img src="images/fuggler-06.jpg" alt="Old Fogies 9吋老頑固系列" onerror="this.parentElement.innerHTML='<div style=\'padding:20px;text-align:center;color:#000;font-weight:900;\'>👴 Old Fogies</div>'">
+          </div>
+          <div>
+            <span class="lab-tag">9 吋展示盒裝系列</span>
+            <h3>Old Fogies 老頑固系列</h3>
+            <p style="color: var(--muted); font-size: 0.9rem; margin-top: 6px;">
+              戴著老花眼鏡、身穿針織開襟毛衣的厭世長輩們！總是嫌棄你的房間太亂，卻又忍不住對你露出整排假牙的 grumpy 絨毛系列。
+            </p>
+          </div>
+        </div>
+
+        <div class="lab-card">
+          <div class="lab-thumb">
+            <img src="images/fuggler-10.jpg" alt="USA 250th Anniversary Special Edition" onerror="this.parentElement.innerHTML='<div style=\'padding:20px;text-align:center;color:#000;font-weight:900;\'>🎩 USA 250th</div>'">
+          </div>
+          <div>
+            <span class="lab-tag" style="background: var(--pink);">2026 歷史級紀念原型</span>
+            <h3>美國建國 250 週年特別版</h3>
+            <p style="color: var(--muted); font-size: 0.9rem; margin-top: 6px;">
+              為紀念 1776–2026 美國 250 週年打造的工作室原型！拼布身軀搭配黑色高帽、茂密白鬍與星條旗領結，散發濃厚的詭異紳士氣息。
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Adoption Guide -->
+  <section class="section" id="adoption-guide">
+    <div class="sticker-box" style="background: linear-gradient(135deg, #1d291a, #1d1a29); padding: 36px; border-radius: 20px;">
+      <h2 class="section-title" style="margin-bottom: 14px;">📜 Fuggler 領養安全須知</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin-top: 20px;">
+        <div style="background: rgba(0,0,0,0.35); padding: 18px; border-radius: 12px; border: 2px solid #2e2e3a;">
+          <h4 style="color: var(--lime); margin-bottom: 6px;">01. 檢查牙齒數量</h4>
+          <p style="font-size: 0.9rem; color: var(--muted);">每隻 2026 新品皆配備專屬口腔結構，請勿將手指伸入牙寶嘴內測試咬合力。</p>
+        </div>
+        <div style="background: rgba(0,0,0,0.35); padding: 18px; border-radius: 12px; border: 2px solid #2e2e3a;">
+          <h4 style="color: var(--cyan); margin-bottom: 6px;">02. 留意鈕扣眼神</h4>
+          <p style="font-size: 0.9rem; color: var(--muted);">無論是半瞇擬真眼或異色鈕扣眼，牠們在半夜凝視你的機率高達 98%。</p>
+        </div>
+        <div style="background: rgba(0,0,0,0.35); padding: 18px; border-radius: 12px; border: 2px solid #2e2e3a;">
+          <h4 style="color: var(--yellow); margin-bottom: 6px;">03. 無法退貨警告</h4>
+          <p style="font-size: 0.9rem; color: var(--muted);">一旦把牠們帶回家，牠們就會自動認領你最喜歡的沙發角落與零食。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>2026 FUGGLER 放克牙寶新品宣傳展示站</strong> ｜ 僅供企劃與新品視覺展示使用</p>
+    <p style="margin-top: 6px; font-size: 0.8rem;">請將對應照片放入同目錄下的 <code>images/</code> 資料夾即可完整顯示所有角色實拍照。</p>
+  </footer>
+
+  <!-- Detail Modal -->
+  <div class="modal-backdrop" id="detailModal">
+    <div class="modal">
+      <button class="modal-close" id="closeModalBtn">✕</button>
+      <div class="modal-img">
+        <img id="modalImg" src="" alt="">
+      </div>
+      <div class="modal-content">
+        <span id="modalSeries" class="card-series"></span>
+        <h2 id="modalTitle" style="font-size: 1.7rem; font-weight: 900; margin-bottom: 10px;"></h2>
+        <p id="modalDesc" style="color: var(--muted); font-size: 0.95rem;"></p>
+        <ul class="spec-list" id="modalSpecs"></ul>
+        <button class="btn-adopt" id="modalAdoptBtn" style="width: 100%; padding: 12px; font-size: 1rem;">+ 加入 2026 領養清單</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart Drawer -->
+  <div class="drawer-backdrop" id="cartDrawer">
+    <div class="drawer">
+      <div class="drawer-header">
+        <h3>🦷 我的 2026 領養清單</h3>
+        <button id="closeCartBtn" style="background:none;border:none;color:#fff;font-size:1.4rem;cursor:pointer;">✕</button>
+      </div>
+      <div class="drawer-items" id="drawerItems"></div>
+      <div>
+        <div class="disclaimer-box">
+          ⚠️ 提醒：點擊預約領養即代表您同意承擔家裡出現詭異笑聲的風險。
+        </div>
+        <button class="btn-primary" id="checkoutBtn" style="width: 100%; text-align: center; cursor: pointer;">送出 2026 新品預約登記</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const fugglers = [
+      {
+        id: 1,
+        name: "海綿寶寶 牙寶",
+        series: "Fuggler × SpongeBob",
+        category: "crossover",
+        badge: "跨界聯名",
+        badgeClass: "badge-crossover",
+        img: "images/fuggler-01.jpg",
+        eyes: "1 擬真半瞇眼 + 1 卡通藍眼",
+        threat: "★★★★★",
+        price: "NT$ 699",
+        desc: "比奇堡最令人坐立難安的鄰居！保留經典白襯衫、紅領帶與棕色方褲，但換上了極具衝擊力的迷離雙眼與整排大暴牙。"
+      },
+      {
+        id: 2,
+        name: "拼布混種毛孩",
+        series: "Fuggler Original Pets",
+        category: "original",
+        badge: "怪奇原創",
+        badgeClass: "badge-original",
+        img: "images/fuggler-02.jpg",
+        eyes: "雙擬真深邃眼",
+        threat: "★★★★☆",
+        price: "NT$ 599",
+        desc: "一邊是垂耳狗狗、一邊是立耳貓咪？棕灰米三色長毛拼接加上不懷好意的露齒笑，牠絕對會把你的拖鞋咬爛。"
+      },
+      {
+        id: 3,
+        name: "蝙蝠俠 DC 聯名款",
+        series: "Fuggler × DC HEROES",
+        category: "crossover",
+        badge: "跨界聯名",
+        badgeClass: "badge-crossover",
+        img: "images/fuggler-03.jpg",
+        eyes: "棕/白異色四孔鈕扣眼",
+        threat: "★★★★★",
+        price: "NT$ 799",
+        desc: "高譚市最詭異的黑暗騎士！紫灰毛絨身軀套上黑色蝙蝠頭套與披風，胸口經典黃黑標誌配上露齒冷笑，壞蛋看了都會做惡夢。"
+      },
+      {
+        id: 4,
+        name: "飛天小女警「花花」",
+        series: "Fuggler × The Powerpuff Girls",
+        category: "crossover",
+        badge: "跨界聯名",
+        badgeClass: "badge-crossover",
+        img: "images/fuggler-04.jpg",
+        eyes: "招牌閃亮電繡大眼",
+        threat: "★★★★☆",
+        price: "NT$ 750",
+        desc: "糖、香料，還有……滿滿人類牙齒？小鎮村隊長「花花」保留了超萌閃亮大眼與粉紅洋裝，卻在張嘴瞬間反差感爆棚！"
+      },
+      {
+        id: 5,
+        name: "2026 實驗室雙色怪",
+        series: "Laboratory Misfits 2026",
+        category: "original",
+        badge: "2026 實驗室",
+        badgeClass: "badge-original",
+        img: "images/fuggler-05.jpg",
+        eyes: "螢光橘/藍發光感鈕扣眼",
+        threat: "★★★★★",
+        price: "NT$ 650",
+        desc: "帶有「MISFITS 2026」認證布標！由深綠與螢光萊姆綠毛絨粗暴縫合而成，身上還沾滿不明黃紫色化學污漬，實驗室最新逃犯就是牠。"
+      },
+      {
+        id: 6,
+        name: "Old Fogies 老頑固系列",
+        series: "ZURU 9-inch Plush Assortment",
+        category: "original",
+        badge: "概念系列",
+        badgeClass: "badge-original",
+        img: "images/fuggler-06.jpg",
+        eyes: "老花眼鏡 + 厭世半垂眼",
+        threat: "★★★☆☆",
+        price: "NT$ 650",
+        desc: "9 吋展示盒裝登場！頂著稀疏白髮、架著老花眼鏡、穿著卡其色針織毛衣的暴躁老爹，永遠準備好對你碎碎念。"
+      },
+      {
+        id: 7,
+        name: "金牌榮耀獎得主",
+        series: "Gold Award Winner Edition",
+        category: "limited",
+        badge: "限定典藏",
+        badgeClass: "badge-limited",
+        img: "images/fuggler-07.jpg",
+        eyes: "薰衣草紫/湖水藍鈕扣眼",
+        threat: "★★★★☆",
+        price: "NT$ 850",
+        desc: "雖然不知道牠贏了什麼比賽（可能是最讓人毛骨悚然獎），這隻深紫搭湖水藍肚皮的毛怪胸前掛著閃亮「GOLD AWARD WINNER」金牌炫耀中。"
+      },
+      {
+        id: 8,
+        name: "Series 5 黃金特別版",
+        series: "Special Gold Edition",
+        category: "limited",
+        badge: "極限量金版",
+        badgeClass: "badge-limited",
+        img: "images/fuggler-08.jpg",
+        eyes: "藍/綠異色鈕扣眼",
+        threat: "★★★★★",
+        price: "NT$ 990",
+        desc: "全身覆蓋奢華金屬光澤的金色長毛，腳邊縫有「SPECIAL GOLD EDITION」專屬標籤，站在展示台上宛如一座詭異又尊貴的獎盃。"
+      },
+      {
+        id: 9,
+        name: "Care Bears 彩虹雲朵熊",
+        series: "Fuggler × Care Bears",
+        category: "crossover",
+        badge: "跨界聯名",
+        badgeClass: "badge-crossover",
+        img: "images/fuggler-09.jpg",
+        eyes: "粉彩漸層鈕扣眼",
+        threat: "★★★★☆",
+        price: "NT$ 799",
+        desc: "粉嫩彩虹條紋毛皮與愛心雨雲肚皮徽章看起來無比治癒，直到你看見牠的粉紅尖爪與整口擬真大牙——愛與混亂的終極結合！"
+      },
+      {
+        id: 10,
+        name: "美國 250 週年紀念原型",
+        series: "USA 250th Anniversary Special",
+        category: "limited",
+        badge: "2026 週年企劃",
+        badgeClass: "badge-limited",
+        img: "images/fuggler-10.jpg",
+        eyes: "倦怠擬真雙眼",
+        threat: "★★★★☆",
+        price: "典藏預購中",
+        desc: "致敬 1776–2026 美國建國 250 週年！灰棕拼接布面加上手工縫線、高禮帽、白鬍鬚與美國國旗花色領結，充滿復古怪誕魅力。"
+      }
+    ];
+
+    const grid = document.getElementById("productGrid");
+    const filterBtns = document.querySelectorAll(".filter-btn");
+    const cart = [];
+
+    function renderGrid(filter = "all") {
+      grid.innerHTML = "";
+      const list = filter === "all" ? fugglers : fugglers.filter(f => f.category === filter);
+
+      list.forEach(item => {
+        const card = document.createElement("div");
+        card.className = "card";
+        card.innerHTML = `
+          <div class="card-img-wrap">
+            <span class="badge-top ${item.badgeClass}">${item.badge}</span>
+            <img src="${item.img}" alt="${item.name}"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="img-fallback">
+              <div class="teeth-icon">😬</div>
+              <strong>${item.name}</strong>
+              <small>${item.img}</small>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-series">${item.series}</div>
+            <h3 class="card-title">${item.name}</h3>
+            <p class="card-desc">${item.desc}</p>
+            <div class="card-meta">
+              <span>危險指數：<strong style="color:var(--yellow)">${item.threat}</strong></span>
+              <strong style="color:var(--lime)">${item.price}</strong>
+            </div>
+            <div class="card-actions">
+              <button class="btn-detail" onclick="openModal(${item.id})">查看檔案</button>
+              <button class="btn-adopt" onclick="addToCart(${item.id})">+ 加入領養</button>
+            </div>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener("click", () => {
+        filterBtns.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderGrid(btn.dataset.filter);
+      });
+    });
+
+    // Modal Logic
+    const modal = document.getElementById("detailModal");
+    let currentModalId = null;
+
+    window.openModal = function(id) {
+      const item = fugglers.find(f => f.id === id);
+      if (!item) return;
+      currentModalId = id;
+      document.getElementById("modalImg").src = item.img;
+      document.getElementById("modalImg").alt = item.name;
+      document.getElementById("modalSeries").textContent = item.series;
+      document.getElementById("modalTitle").textContent = item.name;
+      document.getElementById("modalDesc").textContent = item.desc;
+      document.getElementById("modalSpecs").innerHTML = `
+        <li><strong>眼部特徵：</strong>${item.eyes}</li>
+        <li><strong>牙齒危險指數：</strong>${item.threat}</li>
+        <li><strong>建議領養價：</strong>${item.price}</li>
+      `;
+      modal.classList.add("open");
+    };
+
+    document.getElementById("closeModalBtn").addEventListener("click", () => modal.classList.remove("open"));
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) modal.classList.remove("open");
+    });
+
+    document.getElementById("modalAdoptBtn").addEventListener("click", () => {
+      if (currentModalId) addToCart(currentModalId);
+      modal.classList.remove("open");
+    });
+
+    // Cart Drawer Logic
+    const drawer = document.getElementById("cartDrawer");
+    const drawerItems = document.getElementById("drawerItems");
+    const cartCount = document.getElementById("cartCount");
+
+    window.addToCart = function(id) {
+      const item = fugglers.find(f => f.id === id);
+      if (!item) return;
+      cart.push(item);
+      updateCartUI();
+      drawer.classList.add("open");
+    };
+
+    window.removeFromCart = function(index) {
+      cart.splice(index, 1);
+      updateCartUI();
+    };
+
+    function updateCartUI() {
+      cartCount.textContent = cart.length;
+      if (cart.length === 0) {
+        drawerItems.innerHTML = `<p style="color:var(--muted); text-align:center; margin-top:40px;">目前尚未收容任何牙寶！<br>快去挑選一隻怪可愛的新夥伴吧。</p>`;
+        return;
+      }
+      drawerItems.innerHTML = cart.map((item, idx) => `
+        <div class="drawer-item">
+          <div>
+            <div style="font-weight:900;">${item.name}</div>
+            <small style="color:var(--lime);">${item.price}</small>
+          </div>
+          <button class="remove-item" onclick="removeFromCart(${idx})">放生</button>
+        </div>
+      `).join("");
+    }
+
+    document.getElementById("openCartBtn").addEventListener("click", () => drawer.classList.add("open"));
+    document.getElementById("closeCartBtn").addEventListener("click", () => drawer.classList.remove("open"));
+    drawer.addEventListener("click", (e) => {
+      if (e.target === drawer) drawer.classList.remove("open");
+    });
+
+    document.getElementById("checkoutBtn").addEventListener("click", () => {
+      if (cart.length === 0) {
+        alert("你的領養清單還是空的喔！");
+        return;
+      }
+      alert(`預約成功！共有 ${cart.length} 隻 2026 Fuggler 已鎖定你的住址，準備出發！🦷`);
+      cart.length = 0;
+      updateCartUI();
+      drawer.classList.remove("open");
+    });
+
+    renderGrid("all");
+    updateCartUI();
+  </script>
+</body>
+</html>
